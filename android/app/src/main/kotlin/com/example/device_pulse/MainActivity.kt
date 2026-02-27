@@ -37,8 +37,8 @@ import kotlin.math.sqrt
 
 class MainActivity : FlutterActivity() {
     companion object {
-        private const val CHANNEL = "com.example.battery_health/channel"
-        private const val EVENT_CHANNEL = "com.example.battery_health/events"
+        private const val CHANNEL = "com.example.device_pulse/channel"
+        private const val EVENT_CHANNEL = "com.example.divice_pulse/events"
         private const val SERVICE_TYPE = "_devicepulse._tcp."
         private const val PERMISSION_REQUEST_CODE = 1001
     }
